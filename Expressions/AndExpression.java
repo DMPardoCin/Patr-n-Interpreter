@@ -1,4 +1,4 @@
-package com.mycompany.patroninterpretor.Expressions;
+package Expressions;
 
 public class AndExpression implements Expression {
     private final Expression expr1;

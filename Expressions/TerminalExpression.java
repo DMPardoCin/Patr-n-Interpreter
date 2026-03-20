@@ -1,4 +1,4 @@
-package com.mycompany.patroninterpretor.Expressions;
+package Expressions;
 
 public class TerminalExpression implements Expression {
     private final String data;
